@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banker's Algorithm | PT101 Project</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9198a1;--blue:#58a6ff;--green:#238636}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#010409;border-bottom:1px solid var(--line);padding:15px max(22px,calc((100% - 1050px)/2));display:flex;gap:14px;align-items:center}header b{font-size:17px}header span{color:var(--muted)}
+main{max-width:1050px;margin:42px auto;padding:0 22px}.crumb{color:var(--blue);font-size:14px;margin-bottom:22px}.pill{border:1px solid var(--line);border-radius:30px;color:var(--muted);padding:2px 9px;font-size:12px;margin-left:8px}
+.hero,.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px}.hero{padding:28px}.hero h1{font-size:clamp(27px,5vw,40px);line-height:1.15;margin:0 0 13px}.hero p{color:var(--muted);max-width:760px;margin:0}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.tag{background:#1f3a5f;color:#9ecbff;padding:4px 10px;border-radius:20px;font-size:12px}
+.layout{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:20px}.panel{padding:22px}.panel h2{font-size:20px;margin:0 0 14px}.panel h3{font-size:16px;margin:22px 0 8px}.muted{color:var(--muted)}ul{padding-left:22px}li{margin:5px 0}
+.files{padding:0;overflow:hidden}.file{display:flex;gap:12px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);color:var(--text);text-decoration:none}.file:last-child{border:0}.file:hover{background:#1c2128}.file small{margin-left:auto;color:var(--muted)}a{color:var(--blue)}
+.btn{display:inline-block;margin:8px 8px 0 0;background:var(--green);color:white;text-decoration:none;padding:9px 14px;border-radius:6px;font-weight:600}.btn.alt{background:#21262d;border:1px solid var(--line);color:var(--text)}
+code,pre{background:#0d1117;border:1px solid var(--line);border-radius:6px}code{padding:2px 5px}pre{padding:14px;overflow:auto}
+footer{text-align:center;color:var(--muted);padding:36px 12px;font-size:13px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}main{margin:24px auto;padding:0 14px}.hero,.panel{padding:19px}}
+</style></head>
+<body>
+<header><b>◉ GitHub</b><span>/</span><b>Bankers-Algorithm</b></header>
+<main>
+<div class="crumb">PT101 / Operating Systems <span class="pill">Public project</span></div>
+<section class="hero">
+<h1>Banker's Algorithm Project</h1>
+<p>A Python implementation of the Banker's Algorithm that checks whether a resource-allocation state is safe, calculates the Need Matrix, finds a safe sequence, and evaluates additional resource requests.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">PT101</span><span class="tag">Operating Systems</span><span class="tag">Resource Allocation</span></div>
+<a class="btn" href="bankers_algorithm.py">View Python code</a><a class="btn alt" href="README.md">Read project guide</a>
+</section>
+<div class="layout">
+<section>
+<div class="panel files">
+<h2>Repository files</h2>
+<a class="file" href="README.md"><span>📄</span><b>README.md</b><small>Project guide</small></a>
+<a class="file" href="bankers_algorithm.py"><span>🐍</span><b>bankers_algorithm.py</b><small>Python source</small></a>
+<a class="file" href="Bankers-Algorithm-Website.zip"><span>🗜️</span><b>Bankers-Algorithm-Website.zip</b><small>Website package</small></a>
+</div>
+<div class="panel" style="margin-top:18px">
+<h2>About the project</h2>
+<p>The Banker's Algorithm is a deadlock-avoidance algorithm. Before granting a resource request, it checks whether the resulting system state can still allow every process to finish.</p>
+<h3>Program features</h3>
+<ul><li>Enter the number of processes and resource types.</li><li>Enter Allocation, Maximum, and Available resource values.</li><li>Calculate the Need Matrix using Maximum − Allocation.</li><li>Run the safety algorithm and display a safe sequence.</li><li>Identify an unsafe state when no safe sequence exists.</li><li>Test additional resource requests before granting them.</li></ul>
+<h3>How to run the Python program</h3>
+<p>Install Python 3, download <code>bankers_algorithm.py</code>, then run this command in a terminal:</p>
+<pre>python bankers_algorithm.py</pre>
+<h3>Sample test data</h3>
+<p><b>Allocation</b></p><pre>0 1 0
+2 0 0
+3 0 2
+2 1 1
+0 0 2</pre>
+<p><b>Maximum</b></p><pre>7 5 3
+3 2 2
+9 0 2
+2 2 2
+4 3 3</pre>
+<p><b>Available:</b> <code>3 3 2</code></p>
+<p>Expected safe sequence: <code>P1 → P3 → P4 → P0 → P2</code>.</p>
+</div>
+</section>
+<aside class="panel">
+<h2>Project details</h2><p class="muted">Course</p><b>PT101</b><p class="muted">Language</p><b>Python 3</b><p class="muted">Topic</p><b>Banker's Algorithm</b><p class="muted">Purpose</p><b>Deadlock avoidance and safe resource allocation</b><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><p class="muted">Student project repository. Source code and documentation are provided for learning and demonstration.</p></aside>
+</div></main><footer>Banker's Algorithm · PT101 Project</footer>
+</body></html>
